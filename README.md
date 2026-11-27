@@ -46,7 +46,7 @@ node scripts/shoot-section.mjs out/ 1440 "#rechner" "#faq=faq"
 
 ## Before this goes live
 
-1. **Calendly.** The booking card loads the shared 60-minute event
+1. **Calendly.** The booking card loads the shared 30-minute event
    (`https://calendly.com/beratung-leibinn-consulting/60min`, the same link on
    every Leibinn site) behind a click-to-load consent step; nothing is requested
    from Calendly before the click. `VITE_CALENDLY_URL` can override it. Styling is

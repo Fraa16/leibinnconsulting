@@ -63,7 +63,7 @@ export default function VertrauenSection() {
               </li>
             ))}
             <li className="flex flex-col gap-2.5 rounded-[18px] bg-white p-[22px]">
-              <span className="text-[36px] font-light leading-none tracking-[-.04em]">55+</span>
+              <span className="text-[36px] font-light leading-none tracking-[-.04em]">150+</span>
               <h3 className="text-[18px] font-semibold">Mandanten begleitet</h3>
               <p className="text-[14px] leading-[1.55] text-stone">
                 Unternehmer, Führungskräfte und Angestellte mit klarer Strategie.

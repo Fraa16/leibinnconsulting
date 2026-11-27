@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 
 interface ImportMetaEnv {
-  /** Optional override; defaults to the shared 60-minute Calendly event. */
+  /** Optional override; defaults to the shared 30-minute Calendly event. */
   readonly VITE_CALENDLY_URL?: string;
   /** Ad tracking, loaded only after consent. Empty = not loaded. */
   readonly VITE_META_PIXEL_ID?: string;
