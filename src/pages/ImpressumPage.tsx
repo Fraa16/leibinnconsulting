@@ -21,9 +21,9 @@ export default function ImpressumPage() {
         <p>
           Leibinn Consulting / Cedrik Robin Leibinn
           <br />
-          Konrad-Zuse-Straße 98
+          Mercedesstraße 5
           <br />
-          71034 Böblingen
+          71063 Sindelfingen
         </p>
         <p>
           Telefon: <a href="tel:+4917634529336">+49 176 34529336</a>

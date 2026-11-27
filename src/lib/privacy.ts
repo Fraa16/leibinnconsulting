@@ -61,7 +61,7 @@ export function privacyPolicy(o: PrivacyOptions): PrivacySection[] {
       title: 'Verantwortlicher',
       blocks: [
         { p: 'Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website ist:' },
-        { p: 'Leibinn Consulting / Cedrik Robin Leibinn\nKonrad-Zuse-Straße 98\n71034 Böblingen' },
+        { p: 'Leibinn Consulting / Cedrik Robin Leibinn\nMercedesstraße 5\n71063 Sindelfingen' },
         { p: `Telefon: [+49 176 34529336](tel:+4917634529336)\nE-Mail: ${MAIL}` },
         {
           p: 'Alle Websites von Leibinn Consulting nutzen dieselben Dienste. Diese Erklärung beschreibt die Funktionen, die es auf dieser Website gibt.',
